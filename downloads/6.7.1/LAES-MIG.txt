@@ -1,0 +1,57 @@
+PEAKNET TENANT ACCESS 6.7.1 - INSTALLATION PAA EN KOLLEGAS PC
+
+1. Download ZIP-filen og pak HELE indholdet ud i en ny mappe.
+   Start ikke programmet direkte inde fra ZIP-visningen.
+
+2. PC'en skal have Microsoft Edge og PowerShell 7.6 eller nyere.
+   PowerShell 7: https://learn.microsoft.com/powershell/scripting/install/install-powershell-on-windows
+   Edge: https://www.microsoft.com/edge
+   Installationsprogrammet installerer ikke disse programmer automatisk.
+   En almindelig PowerShell 7.6+-installation eller pwsh.exe paa PATH kan bruges.
+
+3. Hvis du skal se det faelles kundekatalog og tidsdata:
+   Synkroniser PEAKNET Securitys dokumentbibliotek via OneDrive FOER foerste start.
+   Appen forventer foelgende sti under DIN Windows-brugerprofil:
+
+     %USERPROFILE%\PEAKNET\PEAKNET Security - Dokumenter\Clients
+
+   Mappen skal vaere den rigtige synkroniserede Clients-mappe.
+   Appen finder ikke automatisk et bibliotek, som er synkroniseret et andet sted.
+   Uden den rigtige synkronisering kan appen starte med et tomt, lokalt katalog.
+   Kontakt Peter/PEAKNET, hvis din OneDrive-sti er anderledes.
+
+4. Dobbeltklik INSTALLER.cmd.
+   Det kontrollerer PEAKNETs signerede manifest og alle 32 programfiler.
+   Appen installeres kun for din bruger, normalt i:
+
+     %LOCALAPPDATA%\Programs\PEAKNET\TenantAccess
+
+   Der oprettes en genvej "PEAKNET Tenant Access" paa dit skrivebord.
+   Ingen administratorrettigheder, certifikattillid eller globale
+   PowerShell-sikkerhedsindstillinger aendres af dette installationsprogram.
+   Organisationens Group Policy, endpoint-beskyttelse og eventuelle
+   applikationsregler har fortsat forrang. Kontakt IT, hvis de blokerer pakken.
+
+5. Brug skrivebordsgenvejen fremover. Den starter din fundne PowerShell 7 direkte.
+   Undgaa at starte App\Start-MSP-Tenant-Launcher.vbs ved en brugerinstalleret
+   PowerShell 7; den gamle VBS-startfil forventer PowerShell 7 under Program Files.
+
+6. Log ind med DIN egen Microsoft/MSP-konto og MFA.
+   Kundeadgang foelger dine eksisterende roller, GDAP og godkendte forbindelser.
+   Appen giver dig ikke automatisk adgang til alle kunder eller AI-telemetri.
+   Huntress/Crayon, certifikatbaserede rapporter og 1Password-skabelonen kan
+   kraeve separat opsaetning paa din PC.
+
+Pakken indeholder kun programfiler og det OFFENTLIGE udgivercertifikat.
+Den indeholder ingen kundekataloger, arbejdstid, auditlogs, adgangstokens,
+API-noegler eller private certifikatnoegler.
+Peters DPAPI-beskyttede forbindelser eller Windows-profil maa ikke kopieres.
+Faelles data, som du allerede har adgang til via SharePoint/OneDrive,
+synkroniseres uden for programmappen efter organisationens normale adgang.
+
+Hvis der allerede ligger andre eller aendrede filer i installationsmappen,
+stopper installationen uden at overskrive dem. Brug appens opdateringsfunktion,
+eller lad IT vaelge en ny tom mappe. En identisk 6.7.1-installation kan genbruges.
+
+Denne pakke aendrer ingen kunders Microsoft 365-rettigheder, politikker eller
+planlagte scanninger. Installer kun den pakke, du har modtaget fra PEAKNET.
