@@ -1,11 +1,11 @@
 {
-    "product":  "PeakNet Tenant Access",
-    "channel":  "stable",
-    "version":  "6.0.0",
-    "publishedUtc":  "2026-10-30T11:59:52.7392614Z",
-    "packageUrl":  "https://github.com/KORSBJERG/PeakNet-Tenant-Access-Releases/releases/download/v6.0.0/PeakNet-Tenant-Access-6.0.0.zip",
-    "packageSha256":  "6F10D2EE0A0D3DA94652A20DC3FB4E71D8169916C38AE7804029B3587D0396B3",
-    "packageSize":  190808,
-    "releaseNotes":  "Adds a read-only Crayon Microsoft 365 licensing and billing dashboard with separate PeakNet and DSData views, renewal dates, costs, known revenue and profit.",
-    "minimumVersion":  "5.2.1"
+  "product": "PeakNet Tenant Access",
+  "channel": "stable",
+  "version": "6.8.2",
+  "publishedUtc": "2026-12-22T08:52:25.9192011Z",
+  "packageUrl": "https://github.com/KORSBJERG/PeakNet-Tenant-Access-Releases/releases/download/v6.8.2/PeakNet-Tenant-Access-6.8.2.zip",
+  "packageSha256": "ECA303A999817A690E1545849EF9A4CD42DB6A461A06A2C5ACD97B47F4C3103C",
+  "packageSize": 349951,
+  "releaseNotes": "Security and reliability maintenance: spreadsheet export protection; authenticated API destination checks; PowerShell 7 updater; safer update validation and rollback. Includes the existing 6.8.1 branding and customer workspace improvements.",
+  "minimumVersion": "5.2.1"
 }
