@@ -1,11 +1,11 @@
 {
   "product": "PeakNet Tenant Access",
   "channel": "stable",
-  "version": "6.8.2",
-  "publishedUtc": "2026-12-22T08:52:25.9192011Z",
-  "packageUrl": "https://github.com/KORSBJERG/PeakNet-Tenant-Access-Releases/releases/download/v6.8.2/PeakNet-Tenant-Access-6.8.2.zip",
-  "packageSha256": "ECA303A999817A690E1545849EF9A4CD42DB6A461A06A2C5ACD97B47F4C3103C",
-  "packageSize": 349951,
-  "releaseNotes": "Security and reliability maintenance: spreadsheet export protection; authenticated API destination checks; PowerShell 7 updater; safer update validation and rollback. Includes the existing 6.8.1 branding and customer workspace improvements.",
+  "version": "6.8.3",
+  "publishedUtc": "2026-12-22T10:36:14.3545338Z",
+  "packageUrl": "https://github.com/KORSBJERG/PeakNet-Tenant-Access-Releases/releases/download/v6.8.3/PeakNet-Tenant-Access-6.8.3.zip",
+  "packageSha256": "F9E421D81B063C147AE8824512A119336CFCD2F8678D4024737FC2F11848207F",
+  "packageSize": 351392,
+  "releaseNotes": "Fix older-launcher updates: explicit PowerShell 7 host and SHA-256 without Get-FileHash module discovery. Support OneDrive cloud placeholders, retain unchanged files such as locked icons, and continue rollback across individual file errors. Preserves signed feed and package verification.",
   "minimumVersion": "5.2.1"
 }
